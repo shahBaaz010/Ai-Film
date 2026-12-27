@@ -29,6 +29,14 @@ https://www.youtube.com/@ReadLoudlyOfficial
 6. https://youtu.be/fvMFM7m_RgY?si=qPhC1x53hC4B8CMK
 
 ## 📸 Screenshot of work :
+<img width="1986" height="1044" alt="24-eiffel-tower-con" src="https://github.com/user-attachments/assets/4553406a-062c-401b-ad5f-ec25ea5a3e8f" />
+<img width="2076" height="1476" alt="17-website-tools-showreel" src="https://github.com/user-attachments/assets/8309b6a6-1fab-4c4a-9163-6cb8a8055d6d" />
+<img width="1986" height="1920" alt="07-grandma-who-never-read" src="https://github.com/user-attachments/assets/a2280476-a97d-4ecd-8b17-a63dc2572351" />
+<img width="1986" height="1920" alt="06-oxford-vs-aztecs" src="https://github.com/user-attachments/assets/0bcf8573-89fd-49ea-a7d7-f867197ff80d" />
+<img width="1986" height="1920" alt="05-great-emu-war" src="https://github.com/user-attachments/assets/a754c037-d9a6-4415-9439-660c17491ee3" />
+<img width="1986" height="1920" alt="04-ronaldo-25000-boy" src="https://github.com/user-attachments/assets/6e35fa50-7210-4c12-9eac-5d4daad86627" />
+<img width="1986" height="1920" alt="03-man-who-read-in-silence" src="https://github.com/user-attachments/assets/25a353c4-bc5e-4b8a-8643-9bb93613347f" />
+<img width="1986" height="1920" alt="02-last-story-before-sleep" src="https://github.com/user-attachments/assets/735eb2e3-456e-4530-93b4-0937c1abbfdb" />
 
 
 <img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/302619c5-2a76-4582-a5cd-6593e1854596" />
