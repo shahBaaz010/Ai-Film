@@ -30,8 +30,6 @@ https://www.youtube.com/@ReadLoudlyOfficial
 
 ## 📸 Screenshot of work :
 
- <img width="1080" height="1920" alt="thumbnail-v2B-memory-bubble-1080x1920" src="https://github.com/user-attachments/assets/dab2b0ed-6758-4ea2-aceb-4fd6370e05b2" />
-<img width="1080" height="1920" alt="thumbnail-man-who-read-in-silence-1080x1920" src="https://github.com/user-attachments/assets/8cf87af4-b72d-4e18-aadd-7f29fa6b2e82" />
 <img width="2002" height="2069" alt="02_scenes_for_approval_part1" src="https://github.com/user-attachments/assets/e247b43f-9b3e-44d1-b90e-1b9d8e0ff65b" />
 
 
