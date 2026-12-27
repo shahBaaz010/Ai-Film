@@ -30,8 +30,6 @@ https://www.youtube.com/@ReadLoudlyOfficial
 
 ## 📸 Screenshot of work :
 
-<img width="2002" height="2069" alt="02_scenes_for_approval_part1" src="https://github.com/user-attachments/assets/e247b43f-9b3e-44d1-b90e-1b9d8e0ff65b" />
-
 
 <img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/302619c5-2a76-4582-a5cd-6593e1854596" />
 
